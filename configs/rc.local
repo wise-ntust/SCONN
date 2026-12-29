@@ -1,0 +1,7 @@
+# /etc/rc.local for every OpenWrt node (Switch, AP1, AP2).
+# Starts Open vSwitch on boot.
+
+export PATH=$PATH:/usr/share/openvswitch/scripts
+ovs-ctl start
+
+exit 0

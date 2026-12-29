@@ -1,0 +1,60 @@
+config interface 'loopback'
+	option device 'lo'
+	option proto 'static'
+	option ipaddr '127.0.0.1'
+	option netmask '255.0.0.0'
+
+config interface 'lan'
+	option type 'bridge'
+	option device 'eth0.11'
+	option proto 'static'
+	option ipaddr '192.168.0.2'
+	option netmask '255.255.255.0'
+	option gateway '192.168.0.1'
+	option dns '192.168.0.1'
+
+config interface 'OF1'
+	option device 'eth0.12'
+	option proto 'static'
+
+config interface 'OF2'
+	option device 'eth0.13'
+	option proto 'static'
+
+config interface 'OF3'
+	option device 'eth0.14'
+	option proto 'static'
+
+config interface 'OF4'
+	option device 'eth0.15'
+	option proto 'static'
+
+config switch
+	option name 'switch0'
+	option reset '1'
+	option enable_vlan '1'
+
+config switch_vlan
+	option device 'switch0'
+	option vlan '11'
+	option ports '1 0t'
+
+config switch_vlan
+	option device 'switch0'
+	option vlan '12'
+	option ports '2 0t'
+
+config switch_vlan
+	option device 'switch0'
+	option vlan '13'
+	option ports '3 0t'
+
+config switch_vlan
+	option device 'switch0'
+	option vlan '14'
+	option ports '4 0t'
+
+config switch_vlan
+	option device 'switch0'
+	option vlan '15'
+	option ports '5 0t'
